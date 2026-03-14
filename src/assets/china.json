@@ -1,0 +1,253 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "name": "北京" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[116.4551, 40.2539], [116.4551, 41.0318], [117.5503, 41.0318], [117.5503, 40.2539], [116.4551, 40.2539]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "上海" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[121.1497, 30.4047], [121.1497, 31.4047], [122.1497, 31.4047], [122.1497, 30.4047], [121.1497, 30.4047]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "广东" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[109.5, 20.0], [109.5, 25.5], [117.5, 25.5], [117.5, 20.0], [109.5, 20.0]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "浙江" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[118.0, 27.0], [118.0, 31.0], [123.0, 31.0], [123.0, 27.0], [118.0, 27.0]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "江苏" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[116.0, 31.0], [116.0, 35.0], [121.0, 35.0], [121.0, 31.0], [116.0, 31.0]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "山东" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[115.0, 34.0], [115.0, 38.0], [122.0, 38.0], [122.0, 34.0], [115.0, 34.0]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "河南" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[110.0, 33.0], [110.0, 36.0], [116.0, 36.0], [116.0, 33.0], [110.0, 33.0]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "河北" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[113.0, 36.0], [113.0, 42.0], [119.0, 42.0], [119.0, 36.0], [113.0, 36.0]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "湖南" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[108.0, 24.0], [108.0, 30.0], [114.0, 30.0], [114.0, 24.0], [108.0, 24.0]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "湖北" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[108.0, 29.0], [108.0, 33.0], [116.0, 33.0], [116.0, 29.0], [108.0, 29.0]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "四川" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[97.0, 26.0], [97.0, 34.0], [108.0, 34.0], [108.0, 26.0], [97.0, 26.0]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "陕西" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[105.0, 32.0], [105.0, 39.0], [111.0, 39.0], [111.0, 32.0], [105.0, 32.0]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "山西" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[110.0, 35.0], [110.0, 40.0], [115.0, 40.0], [115.0, 35.0], [110.0, 35.0]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "安徽" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[114.0, 29.0], [114.0, 34.0], [119.0, 34.0], [119.0, 29.0], [114.0, 29.0]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "福建" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[116.0, 23.0], [116.0, 28.0], [121.0, 28.0], [121.0, 23.0], [116.0, 23.0]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "江西" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[113.0, 24.0], [113.0, 30.0], [117.0, 30.0], [117.0, 24.0], [113.0, 24.0]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "辽宁" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[120.0, 40.0], [120.0, 43.0], [125.0, 43.0], [125.0, 40.0], [120.0, 40.0]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "吉林" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[121.0, 41.0], [121.0, 46.0], [131.0, 46.0], [131.0, 41.0], [121.0, 41.0]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "黑龙江" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[121.0, 44.0], [121.0, 53.0], [135.0, 53.0], [135.0, 44.0], [121.0, 44.0]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "内蒙古" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[97.0, 37.0], [97.0, 53.0], [126.0, 53.0], [126.0, 37.0], [97.0, 37.0]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "广西" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[104.0, 20.0], [104.0, 26.0], [112.0, 26.0], [112.0, 20.0], [104.0, 20.0]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "云南" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[97.0, 21.0], [97.0, 29.0], [106.0, 29.0], [106.0, 21.0], [97.0, 21.0]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "贵州" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[103.0, 24.0], [103.0, 29.0], [109.0, 29.0], [109.0, 24.0], [103.0, 24.0]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "甘肃" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[92.0, 32.0], [92.0, 43.0], [108.0, 43.0], [108.0, 32.0], [92.0, 32.0]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "青海" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[89.0, 32.0], [89.0, 39.0], [103.0, 39.0], [103.0, 32.0], [89.0, 32.0]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "宁夏" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[104.0, 35.0], [104.0, 39.0], [107.0, 39.0], [107.0, 35.0], [104.0, 35.0]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "新疆" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[73.0, 34.0], [73.0, 49.0], [96.0, 49.0], [96.0, 34.0], [73.0, 34.0]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "西藏" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[78.0, 27.0], [78.0, 37.0], [97.0, 37.0], [97.0, 27.0], [78.0, 27.0]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "台湾" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[120.0, 21.0], [120.0, 25.0], [122.0, 25.0], [122.0, 21.0], [120.0, 21.0]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "香港" },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [114.1733, 22.3200]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "澳门" },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [113.5490, 22.1987]
+      }
+    }
+  ]
+}
